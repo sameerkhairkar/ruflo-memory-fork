@@ -5,7 +5,7 @@
     "moduleResolution": "bundler",
     "lib": ["ES2022"],
     "outDir": "./dist",
-    "rootDir": "./",
+    "rootDir": "./src",
     "strict": true,
     "esModuleInterop": true,
     "skipLibCheck": true,
@@ -19,20 +19,14 @@
     "noUnusedParameters": false,
     "noImplicitReturns": true,
     "noFallthroughCasesInSwitch": true,
-    "noImplicitAny": false,
-    "paths": {
-      "@v3/*": ["./v3/*"]
-    },
-    "baseUrl": "."
+    "noImplicitAny": false
   },
   "include": [
-    "v3/**/*.ts"
+    "src/memory-mcp/**/*.ts"
   ],
   "exclude": [
     "node_modules",
     "dist",
-    "**/*.test.ts",
-    "**/*.bench.ts",
-    "v3/__tests__/**/*.ts"
+    "**/*.test.ts"
   ]
 }
